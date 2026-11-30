@@ -107,3 +107,21 @@ mit_learn/
 - **周五晚**：看 lecture 视频（1h）+ 对 FAQ（0.5h）
 - **周末**：场景推演 + 与 Lab 对应（2h）
 - 每完成一个 P 阶段，做一次合上书自测；进入下一阶段前在 `notes/` 写一篇阶段总结。
+
+---
+
+## ☕ 赞赏一下
+
+这个项目是我利用业余时间一点点磨出来的。如果它帮你省下了时间、少踩了一个坑，**赏赐一块钱**，让我去买杯奶茶，可好？感谢您了 ~
+
+<div align="center">
+  <img src="./img/zhifubao.png" width="200" height="200" alt="支付宝收款码" />
+  <img src="./img/wechat.png" width="200" height="200" alt="微信收款码" />
+</div>
+
+## 📖 更多智慧结晶
+
+这些项目背后的设计思路、踩坑记录和完整复盘，我都写在 GitHub 博客 **[大猫赛博历险记](https://qingyuanlee.github.io/)** 里了。
+如果这里的内容对你有启发，欢迎去博客继续逛，那里有更系统的沉淀，一起学习进步。
+
+👉 https://qingyuanlee.github.io/
